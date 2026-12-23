@@ -3,7 +3,7 @@
 # 💫 About Me:
 🏫 Undergraduate Student of Information System (7th Semester)<br>
 🎨 Frontend Web Developer (JavaScript)<br>💻 Backend Web Developer (PHP)<br><br>
-👯 I’m open to collaborate on Web App Project<br>🌱 I’m currently learning React.js Ecosystems
+👯 I’m open to collaborate on Web App Project<br>🌱 I’m currently learning React.js Ecosystems & Data Science/ML
 
 
 ## 🌐 Socials:
